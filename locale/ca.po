@@ -109,3 +109,11 @@ msgstr "Afegeix"
 msgctxt "wizard_button:account.bank.statement.payment.add,start,end:"
 msgid "Cancel"
 msgstr "Cancel·la"
+
+msgctxt "model:account.bank.statement.payment.add.start,string:"
+msgid "Account Bank Statement Payment Add Start"
+msgstr "Inici de l’addició de pagaments"
+
+msgctxt "selection:account.bank.statement.move.line,line_state:"
+msgid "Cancelled"
+msgstr "Cancel·lat"
